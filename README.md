@@ -123,4 +123,4 @@ Configuration files on the installed system:
 
 ## License
 
-MIT
+GPL 3.0
